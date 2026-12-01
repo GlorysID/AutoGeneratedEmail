@@ -14,6 +14,10 @@ venv.bak/
 # Node
 node_modules/
 .npm/
+.next/
+out/
+.vercel/
+*.tsbuildinfo
 
 # OS generated files
 .DS_Store
@@ -27,5 +31,10 @@ Thumbs.db
 # Project specific
 uidump.xml
 gmail_gratis.txt
+akun_gmail_hasil.txt
 credentials.json
 token.json
+*.log
+
+# Third-party Android SDK binaries (download separately)
+platform-tools/
